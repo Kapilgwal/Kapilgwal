@@ -1,29 +1,54 @@
+👋 Hello, I'm Kapil Gwal!
 
-# 👋 Hello, I'm Kapil Gwal!
-Aspiring Backend Development
+Software Engineer | .NET Core Backend Developer
 
+🚀 About Me
 
-# 🚀 About Me
-I am an aspiring data analyst with a keen interest in backend development.
-I am passionate about leveraging data to uncover insights and drive impactful decisions. 
-My journey in the tech world has equipped me with a diverse skill set that spans across various domains like machine learning and django developement
+I am a Software Engineer specializing in .NET Core Backend Development with experience building secure, database-driven ASP.NET Core Web APIs and RESTful services for e-governance and consumer platforms.
 
-# 🔧 Skills
-1) C++
-2) Python
-3) Data Structures & Algorithms (DSA)
-4) Django | Django Rest framework
+🔭 Currently working on backend architectures in C# and ASP.NET Core with MediatR (CQRS), JWT authentication, and SQL Server / PostgreSQL optimization.
 
+🛠️ Experienced in building background services & automated data-sync schedulers, as well as troubleshooting full-stack issues across React and Flutter.
 
+💡 Passionate about writing clean, maintainable code using SOLID principles, Dependency Injection, and Clean Architecture.
 
-# 🌱 What I'm Currently Learning
-I am constantly exploring new technologies and methodologies to enhance my skill set. Currently, I am delving deeper into:
-django
-django rest framework
+📍 Based in Bhopal, Madhya Pradesh, India.
 
+🔧 Tech Stack & Skills
 
-# 🧠 Interests
-1) Backend Development
-   
+Backend & .NET
 
+Databases & Data Access
 
+Frontend & Tools
+
+💻 Featured Work & Projects
+
+Third-Party Data Sync Scheduler (.NET Core, C#, REST APIs, SQL)
+Built an automated background scheduler that periodically pulls data from external third-party REST APIs, deserializes and maps payloads, and persists records into SQL tables with structured exception handling, retry logic, and logging.
+
+🌱 Currently Focusing On
+
+Deepening expertise in Clean Architecture, CQRS / MediatR, and scalable ASP.NET Core system design.
+
+Optimizing SQL Server & PostgreSQL stored procedures and analytical queries.
+
+Sharpening Data Structures & Algorithms (DSA) problem-solving on LeetCode.
+
+🧠 Interests
+
+Backend Engineering & Distributed Systems
+
+API Design & Performance Tuning
+
+Database Optimization & Background Job Processing
+
+📫 Let's Connect
+
+Feel free to reach out for backend engineering collaborations, .NET Core discussions, or opportunities!
+
+LinkedIn: linkedin.com/in/29-kapil-09-gwal
+
+LeetCode: leetcode.com/u/kapil_gwal_29
+
+Email: kapilgwal2001@gmail.com
